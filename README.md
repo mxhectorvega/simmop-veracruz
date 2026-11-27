@@ -187,8 +187,10 @@ Civil.
 
 ## Licencia
 
-MIT — ver [LICENSE](LICENSE). La licencia cubre el software; los datos son de
-terceros y conservan su titularidad.
+MIT — ver [LICENSE](LICENSE). La licencia cubre el software.
+
+Los datos son de terceros y conservan su titularidad; la atribución de cada
+fuente está en [NOTICE](NOTICE).
 
 ---
 

@@ -1,0 +1,40 @@
+# Atribución de datos
+
+La licencia **MIT** del archivo [`LICENSE`](LICENSE) cubre **el software** de
+este repositorio.
+
+Los **datos** que el sistema consume son públicos y de terceros. Cada fuente
+conserva su propia titularidad y condiciones de uso, y no se redistribuyen en
+este repositorio: el software los consulta en el momento.
+
+| Fuente | Titular | Sitio |
+|---|---|---|
+| Estaciones meteorológicas (SIVEA) | Servicio Meteorológico Nacional, CONAGUA | <https://smn.conagua.gob.mx> |
+| Mareógrafo de Veracruz | Servicio Mareográfico Nacional, IGEF-UNAM | <https://www.mareografico.unam.mx> |
+| Nivel del mar | IOC/UNESCO — Sea Level Station Monitoring Facility | <https://www.ioc-sealevelmonitoring.org> |
+| Estado de navegación | ASIPONA Veracruz — tablero MEDIPORT | <https://www.mediport.com.mx> |
+| Pronóstico numérico | Windy.com (modelos del ECMWF) | <https://www.windy.com> |
+| Pronóstico numérico | Náutide / World Weather Online | <https://tablademareas.com> |
+
+## Cita obligatoria del Servicio Mareográfico Nacional
+
+Al utilizar información del Servicio Mareográfico Nacional, la fuente debe
+acreditarse textualmente como:
+
+> "SMN: Universidad Nacional Autónoma de México, Instituto de Geofísica,
+> Servicio Mareográfico Nacional, México."
+
+Dirección electrónica: <http://www.mareografico.unam.mx>
+
+## Datos derivados
+
+Las series normalizadas que el sistema almacena en su base local son
+**derivadas** de las fuentes anteriores. Si se publican o comparten, deben
+acompañarse de la atribución correspondiente a cada fuente de origen, según la
+tabla anterior.
+
+## Nota sobre las condiciones de uso
+
+Las condiciones de uso de cada portal son responsabilidad de quien despliega el
+sistema. Este repositorio documenta los endpoints verificados a la fecha de
+publicación; los proveedores pueden cambiarlos sin aviso.

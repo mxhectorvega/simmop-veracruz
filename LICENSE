@@ -19,24 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-## Nota sobre los datos
-
-La licencia MIT cubre **el software**. Los datos que el sistema consume son
-públicos y de terceros; cada uno conserva su propia titularidad y condiciones
-de uso:
-
-| Fuente | Titular | Sitio |
-|---|---|---|
-| SMN SIVEA | Servicio Meteorológico Nacional (CONAGUA) | smn.conagua.gob.mx |
-| Mareógrafo Veracruz | Servicio Mareográfico Nacional, IGEF-UNAM | mareografico.unam.mx |
-| Nivel del mar | IOC/UNESCO — Sea Level Station Monitoring Facility | ioc-sealevelmonitoring.org |
-| Estado de navegación | ASIPONA Veracruz — tablero MEDIPORT | mediport.com.mx |
-| Pronóstico numérico | Windy.com (modelos ECMWF) | windy.com |
-| Pronóstico numérico | Náutide / World Weather Online | tablademareas.com |
-
-Al citar datos del Servicio Mareográfico Nacional, la fuente se acredita como:
-"SMN: Universidad Nacional Autónoma de México, Instituto de Geofísica,
-Servicio Mareográfico Nacional, México."

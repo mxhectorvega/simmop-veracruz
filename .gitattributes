@@ -1,0 +1,29 @@
+# Atributos de Git
+# Normaliza el fin de línea en el repositorio y marca los binarios.
+
+* text=auto eol=lf
+
+*.py      text diff=python
+*.sql     text diff=sql
+*.md      text diff=markdown
+*.yml     text
+*.yaml    text
+*.toml    text
+*.cff     text
+*.json    text
+*.txt     text
+
+# Binarios
+*.jpg     binary
+*.jpeg    binary
+*.png     binary
+*.ico     binary
+*.db      binary
+*.sqlite  binary
+
+# Archivos generados: excluidos de la vista de diffs y del recuento
+data/**            linguist-generated=true
+*.db               linguist-generated=true
+*.db-wal           linguist-generated=true
+*.db-shm           linguist-generated=true
+assets/favicon-*   linguist-generated=true

@@ -1,0 +1,61 @@
+# SIMMOP Veracruz — unidad de systemd
+# SPDX-License-Identifier: MIT
+#
+# Alternativa al contenedor. Instalar en /etc/systemd/system/simmop.service
+# y ajustar rutas y usuario según el servidor.
+
+[Unit]
+Description=SIMMOP Veracruz — Sistema de Monitoreo Meteorológico y Operativo Portuario
+Documentation=https://github.com/mxhectorvega/simmop-veracruz
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=simmop
+Group=simmop
+WorkingDirectory=/opt/simmop
+
+Environment=PYTHONPATH=/opt/simmop/src
+Environment=SIMMOP_DATA=/var/lib/simmop
+Environment=SIMMOP_PORT=8796
+Environment=SIMMOP_INTERVALO_S=300
+Environment=TZ=America/Mexico_City
+
+ExecStart=/usr/bin/python3 -m simmop run
+
+Restart=always
+RestartSec=10
+
+# --- Endurecimiento ---
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/simmop
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+ProtectClock=true
+ProtectHostname=true
+RestrictAddressFamilies=AF_INET AF_INET6
+RestrictNamespaces=true
+RestrictRealtime=true
+RestrictSUIDSGID=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+SystemCallArchitectures=native
+
+# --- Recursos ---
+MemoryMax=256M
+CPUQuota=100%
+
+# --- Bitácora ---
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=simmop
+
+[Install]
+WantedBy=multi-user.target

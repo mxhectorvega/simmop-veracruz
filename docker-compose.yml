@@ -1,0 +1,64 @@
+# SIMMOP Veracruz — despliegue en contenedor
+# SPDX-License-Identifier: MIT
+#
+# Modelo de producción: el código viaja en la imagen, los datos viven en un
+# volumen. Actualizar el sistema es reconstruir la imagen y recrear el
+# contenedor; la base no se toca.
+#
+#   docker compose up -d --build
+#   docker compose logs -f
+
+services:
+  simmop:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: simmop-veracruz:1.0.0
+    container_name: simmop
+    restart: unless-stopped
+
+    environment:
+      TZ: America/Mexico_City
+      SIMMOP_PORT: "8796"
+      SIMMOP_INTERVALO_S: "300"      # cadencia de ingesta, en segundos
+      SIMMOP_DATA: /app/data
+
+    ports:
+      # Se publica solo en la IP del anfitrión, no en 0.0.0.0: el servicio
+      # sale a internet por el túnel de Cloudflare, no por el puerto.
+      - "10.0.0.21:8796:8796"
+
+    volumes:
+      # Solo los datos. El código va en la imagen para que la versión
+      # desplegada sea siempre la construida, no la del directorio de trabajo.
+      - ./data:/app/data
+
+    # El contenedor no necesita escribir nada fuera de /app/data.
+    read_only: true
+    tmpfs:
+      - /tmp
+
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+          cpus: "1.0"
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+    healthcheck:
+      test: ["CMD", "python3", "-c",
+             "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8796/salud',timeout=5)"]
+      interval: 60s
+      timeout: 10s
+      retries: 3
+      start_period: 30s

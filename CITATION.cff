@@ -1,0 +1,62 @@
+# Cómo citar este software
+# Formato Citation File Format 1.2.0 — https://citation-file-format.github.io/
+
+cff-version: 1.2.0
+message: "Si usa este software o sus datos derivados, cítelo como se indica."
+title: "SIMMOP Veracruz — Sistema de Monitoreo Meteorológico y Operativo Portuario"
+abstract: >-
+  Sistema de ingesta, normalización y reporte de las condiciones meteorológicas
+  y oceanográficas del puerto de Veracruz. Integra siete fuentes públicas
+  (SMN, UNAM, IOC/UNESCO, ASIPONA, Windy y Náutide), normaliza todo a UTC,
+  valida cada lectura contra rangos físicos y produce el reporte institucional
+  de la Capitanía de Puerto, para sustentar la decisión de abrir o cerrar el
+  puerto a la navegación menor y mayor.
+type: software
+authors:
+  - family-names: Vega
+    given-names: Héctor
+    email: mxhectorvega@gmail.com
+    affiliation: >-
+      Secretaría de Marina — Capitanía de Puerto Regional en Veracruz,
+      Departamento de Meteorología
+repository-code: "https://github.com/mxhectorvega/simmop-veracruz"
+url: "https://met.mxhectorvega.qzz.io"
+license: MIT
+license-url: "https://github.com/mxhectorvega/simmop-veracruz/blob/main/LICENSE"
+version: 1.0.0
+date-released: "2026-11-27"
+keywords:
+  - meteorología
+  - oceanografía
+  - puerto
+  - Veracruz
+  - oleaje
+  - mareas
+  - navegación marítima
+  - datos en tiempo real
+  - Secretaría de Marina
+  - Autoridad Marítima Nacional
+references:
+  - type: standard
+    title: "Guide to Instruments and Methods of Observation (WMO-No. 8)"
+    institution:
+      name: "Organización Meteorológica Mundial"
+    volume: "Vol. I — Measurement of Meteorological Variables"
+    year: 2023
+  - type: standard
+    title: "The International System of Units (SI), 9th edition"
+    institution:
+      name: "Bureau International des Poids et Mesures"
+    year: 2019
+    url: "https://www.bipm.org/en/publications/si-brochure"
+  - type: standard
+    title: "ISO 80000-3:2019 — Quantities and units — Part 3: Space and time"
+    institution:
+      name: "International Organization for Standardization"
+    year: 2019
+  - type: standard
+    title: "RFC 3339 — Date and Time on the Internet: Timestamps"
+    institution:
+      name: "Internet Engineering Task Force"
+    year: 2002
+    url: "https://www.rfc-editor.org/rfc/rfc3339"

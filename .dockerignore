@@ -1,0 +1,41 @@
+# Contexto de construcción de Docker.
+# Todo lo que no sea código o activos del tablero queda fuera de la imagen.
+
+.git
+.gitignore
+.gitattributes
+.github
+
+# Datos locales y credenciales
+data/
+*.db
+*.db-wal
+*.db-shm
+*.creds
+.windy_creds
+.env
+.env.*
+
+# Documentación y pruebas (no hacen falta en la imagen)
+docs/
+tests/
+*.md
+!README.md
+
+# Entorno de desarrollo
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Bitácoras
+*.log
+logs/

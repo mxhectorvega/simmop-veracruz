@@ -1,0 +1,42 @@
+MIT License
+
+Copyright (c) 2026 Héctor Vega <mxhectorvega@gmail.com>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Nota sobre los datos
+
+La licencia MIT cubre **el software**. Los datos que el sistema consume son
+públicos y de terceros; cada uno conserva su propia titularidad y condiciones
+de uso:
+
+| Fuente | Titular | Sitio |
+|---|---|---|
+| SMN SIVEA | Servicio Meteorológico Nacional (CONAGUA) | smn.conagua.gob.mx |
+| Mareógrafo Veracruz | Servicio Mareográfico Nacional, IGEF-UNAM | mareografico.unam.mx |
+| Nivel del mar | IOC/UNESCO — Sea Level Station Monitoring Facility | ioc-sealevelmonitoring.org |
+| Estado de navegación | ASIPONA Veracruz — tablero MEDIPORT | mediport.com.mx |
+| Pronóstico numérico | Windy.com (modelos ECMWF) | windy.com |
+| Pronóstico numérico | Náutide / World Weather Online | tablademareas.com |
+
+Al citar datos del Servicio Mareográfico Nacional, la fuente se acredita como:
+"SMN: Universidad Nacional Autónoma de México, Instituto de Geofísica,
+Servicio Mareográfico Nacional, México."

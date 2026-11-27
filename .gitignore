@@ -1,0 +1,55 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Entornos
+.venv/
+venv/
+env/
+.conda/
+
+# Distribución
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Pruebas y cobertura
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Datos locales (nunca versionar la base ni los descartes)
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Credenciales — jamás al repositorio
+.env
+.env.*
+*.creds
+.windy_creds
+*_creds
+
+# Editores y sistema
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Bitácoras
+*.log
+logs/
+
+# Respaldos del ingress de Cloudflare (pueden traer hostnames internos)
+cf/

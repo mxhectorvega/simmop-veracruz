@@ -1,0 +1,78 @@
+# SPDX-License-Identifier: MIT
+# SPDX-FileCopyrightText: 2026 Héctor Vega <mxhectorvega@gmail.com>
+#
+# Empaquetado conforme a PEP 621. El proyecto no tiene dependencias de
+# ejecución: solo biblioteca estándar de Python 3.11+.
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simmop-veracruz"
+version = "1.0.0"
+description = "Sistema de Monitoreo Meteorológico y Operativo Portuario — Puerto de Veracruz"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Héctor Vega", email = "mxhectorvega@gmail.com" }]
+keywords = [
+    "meteorología", "oceanografía", "puerto", "veracruz", "semar",
+    "navegación", "oleaje", "mareas", "tiempo-real",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Government",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Spanish",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Atmospheric Science",
+    "Topic :: Scientific/Engineering :: GIS",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["ruff>=0.6", "mypy>=1.11"]
+
+[project.urls]
+Homepage = "https://github.com/mxhectorvega/simmop-veracruz"
+Source = "https://github.com/mxhectorvega/simmop-veracruz"
+"Reporte de fallas" = "https://github.com/mxhectorvega/simmop-veracruz/issues"
+
+[project.scripts]
+simmop = "simmop.__main__:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "C4", "SIM", "D", "ANN"]
+ignore = [
+    "D203",   # conflicto con D211 (regla de una línea en blanco)
+    "ANN101", # self no se anota
+    "ANN102", # cls no se anota
+    "ANN401", # permitimos `object` en funciones de validación
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.mypy]
+python_version = "3.11"
+warn_unused_configs = true
+disallow_untyped_defs = false
+ignore_missing_imports = true
